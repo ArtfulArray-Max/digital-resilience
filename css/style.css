@@ -233,6 +233,13 @@ body{
     font-size:32px;
     margin-bottom:22px;
 }
+.card-illustration {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 22px;
+}
 .topic-card h3{
     color:#303B32;
     font-size:20px;
@@ -1480,7 +1487,7 @@ html{
 }
 @media (min-width: 901px) {
     .navbar .logo {
-        margin-left: 110px;
+        margin-left: 5px;
     }
 }
 @media (max-width: 900px) {
@@ -1492,4 +1499,20 @@ html{
 /* SPACE BELOW CHALLENGES HERO BUTTON */
 .challenge-hero-btn {
     margin-bottom: 30px;
+}
+.card-illustration {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 18px;
+}
+/* CHALLENGE CARD ILLUSTRATIONS */
+
+.challenge-illustration {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 20px;
 }
