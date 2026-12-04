@@ -1516,3 +1516,31 @@ html{
     display: block;
     margin-bottom: 20px;
 }
+/* MOBILE TOPIC CARD LAYOUT */
+@media (max-width: 600px) {
+
+    .topics {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 16px;
+        padding-right: 16px;
+        box-sizing: border-box;
+    }
+
+    .topic-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .topic-card {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .card-illustration {
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+}
