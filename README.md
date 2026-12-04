@@ -30,7 +30,7 @@ The Learn page provides educational content across six key digital resilience to
 - **Cyberbullying** – Understanding cyberbullying and how to respond to it.
 - **Fake News & Scams** – Developing critical thinking skills to identify misleading information and online scams.
 - **Digital Wellbeing** – Encouraging balanced and healthy digital habits.
-- **Digital Footprint** – Understanding how online activities contribute to a person's digital identity and reputation.
+- **Digital Footprint** – Understanding how online activities contribute to a person's digital identity and online reputation.
 
 ### 2. Interactive Challenges
 
@@ -65,6 +65,7 @@ The website was developed using the following technologies:
 
 The project is organised into the following folders and files:
 
+```text
 digital-resilience/
 │
 ├── css/
@@ -81,10 +82,11 @@ digital-resilience/
 ├── learn.html
 ├── challenges.html
 └── README.md
+```
 
 ## How to Access the Website
 
-The website is hosted online using GitHub Pages and can be accessed through it's live URL.
+The website is hosted online using GitHub Pages and can be accessed through its live URL.
 
 ## AI Tools Acknowledgement
 

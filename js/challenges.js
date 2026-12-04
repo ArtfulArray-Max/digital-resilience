@@ -259,7 +259,7 @@ if (passwordInput) {
 
         if (score === 4) {
             passwordFeedback.textContent =
-                "Good work! Your sample meets all four checks. Remember, length and uniqueness matter too.";
+                "Good work! Your sample meets all four checks. Remember length and uniqueness matter too.";
         } else {
             passwordFeedback.textContent = feedback.join(" ");
         }
@@ -368,7 +368,7 @@ function showWellnessResult() {
             "Stay mindful of how notifications affect your attention."
         ];
     } else if (wellnessScore <= 9) {
-        heading = "There is room for improvement";
+        heading = "There's room for improvement";
         message = "Some of your digital habits may be affecting your routine. A few small changes could help you create a healthier balance.";
         suggestions = [
             "Set specific times to check notifications.",
