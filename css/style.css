@@ -1944,7 +1944,14 @@ html{
     }
 }
 @media screen and (min-width: 1101px) {
-    .navbar .logo {
+    header#home.navbar .logo {
         margin-left: -100px;
+        left: -10px;
+    }
+}
+@media screen and (min-width: 1101px) {
+    header#home .navbar .logo {
+        position: relative;
+        left: -5px;
     }
 }
