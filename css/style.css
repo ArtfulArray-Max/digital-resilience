@@ -1730,3 +1730,55 @@ html{
         gap: 12px;
     }
 }
+
+/* FORCE SHARED MOBILE NAVIGATION ON ALL PAGES */
+@media screen and (max-width: 600px) {
+
+    header .navbar {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 12px !important;
+        padding: 16px 10px !important;
+        width: 100% !important;
+    }
+
+    header .navbar .nav-links {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 18px !important;
+        width: 100% !important;
+        order: 1 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        list-style: none !important;
+    }
+
+    header .navbar .nav-links a {
+        display: inline-block !important;
+        font-size: 12px !important;
+        white-space: nowrap !important;
+    }
+
+    header .navbar .logo {
+        order: 2 !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        margin: 0 !important;
+    }
+
+    header .navbar .logo-icon {
+        width: 32px !important;
+        height: 32px !important;
+        font-size: 25px !important;
+    }
+
+    header .navbar .logo-text {
+        font-size: 18px !important;
+    }
+}
