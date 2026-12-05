@@ -1517,7 +1517,7 @@ html{
     margin-bottom: 20px;
 }
 /* MOBILE TOPIC CARD LAYOUT */
-@media (max-width: 600px) {
+@media screen and (max-width: 600px) {
 
     .topics {
         width: 100%;
@@ -1527,14 +1527,17 @@ html{
         box-sizing: border-box;
     }
 
-    .topic-grid {
+   .topic-grid {
+        display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 18px;
+        width: 100%;
     }
 
     .topic-card {
         width: 100%;
         min-width: 0;
+        padding: 16px;
         box-sizing: border-box;
     }
 
@@ -1543,4 +1546,4 @@ html{
         height: auto;
         object-fit: contain;
     }
-}
+} 
