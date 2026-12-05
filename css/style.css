@@ -39,9 +39,16 @@ body{
     justify-content: space-between;
     align-items: center;
 }
+@media screen and (min-width: 1101px) {
+    .navbar .logo {
+        margin-left: 35px;
+    }
+}
 .logo{
     Display: flex;
+    flex-direction:row;
     align-items: center;
+    justify-content: flex-start;
     gap:12px;
     text-decoration: none;
     font-size: 21px;
@@ -60,11 +67,14 @@ body{
 }
 .logo-text{
     display: flex;
+    flex-direction: row;
+    align-items: center;
     gap: 6px;
     color: white;
     font-size:21px;
     font-weight:bold;
-    letter-spacing:0.5px
+    letter-spacing:0.5px;
+    white-space:nowrap;
 }
 .digital{
     color:var(--sage);
@@ -1922,5 +1932,12 @@ html{
     .topic-illustration img {
         max-width: 100%;
         height: auto;
+    }
+}
+/* DESKTOP LOGO POSITION */
+@media screen and (min-width: 1101px) {
+    header .navbar > .logo {
+        position: relative;
+        left: 105px;
     }
 }
