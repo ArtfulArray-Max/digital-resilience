@@ -41,7 +41,9 @@ body{
 }
 @media screen and (min-width: 1101px) {
     .navbar .logo {
-        margin-left: 35px;
+        margin-left: -15px;
+         position: relative;
+         left: -20px;
     }
 }
 .logo{
@@ -1939,5 +1941,10 @@ html{
     header .navbar > .logo {
         position: relative;
         left: 105px;
+    }
+}
+@media screen and (min-width: 1101px) {
+    .navbar .logo {
+        margin-left: -100px;
     }
 }
