@@ -490,7 +490,7 @@ body{
     display:block;
     color:var(--sage);
 }
-.lean-hero-content >p:not(.section-label){
+.learn-hero-content >p:not(.section-label){
     color:var(--text-muted);
     font-size:16px;
     line-height:1.8;
@@ -1731,54 +1731,196 @@ html{
     }
 }
 
-/* FORCE SHARED MOBILE NAVIGATION ON ALL PAGES */
+
+/* CHALLENGES PAGE - MOBILE NAVIGATION */
 @media screen and (max-width: 600px) {
 
-    header .navbar {
+    body > header .navbar {
         display: flex !important;
         flex-direction: column !important;
         align-items: center !important;
         justify-content: center !important;
-        gap: 12px !important;
-        padding: 16px 10px !important;
+        gap: 14px !important;
         width: 100% !important;
+        padding: 16px 12px !important;
     }
 
-    header .navbar .nav-links {
+    body > header .navbar .nav-links {
+        order: 1 !important;
         display: flex !important;
         flex-direction: row !important;
-        flex-wrap: wrap !important;
         justify-content: center !important;
         align-items: center !important;
-        gap: 18px !important;
+        flex-wrap: wrap !important;
+        gap: 16px !important;
         width: 100% !important;
-        order: 1 !important;
         margin: 0 !important;
         padding: 0 !important;
-        list-style: none !important;
     }
 
-    header .navbar .nav-links a {
-        display: inline-block !important;
+    body > header .navbar .nav-links a {
         font-size: 12px !important;
         white-space: nowrap !important;
     }
 
-    header .navbar .logo {
+    body > header .navbar .logo {
         order: 2 !important;
         display: flex !important;
-        justify-content: center !important;
         align-items: center !important;
+        justify-content: center !important;
         margin: 0 !important;
     }
 
-    header .navbar .logo-icon {
+    body > header .navbar .logo-icon {
         width: 32px !important;
         height: 32px !important;
         font-size: 25px !important;
     }
 
-    header .navbar .logo-text {
+    body > header .navbar .logo-text {
         font-size: 18px !important;
+    }
+}
+
+/* MOBILE INTRO STRIP FIX */
+@media screen and (max-width: 600px) {
+
+    .intro-strip {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        width: 100%;
+        padding: 18px 20px;
+        box-sizing: border-box;
+    }
+
+    .intro-strip p {
+        width: 100%;
+        margin: 0;
+        text-align: left;
+    }
+
+    .intro-strip div {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 12px 20px;
+        width: 100%;
+    }
+
+    .intro-strip span {
+        white-space: nowrap;
+    }
+
+}
+
+/* MOBILE LEARN PAGE SPACING FIX */
+@media screen and (max-width: 600px) {
+    .learn-hero .challenge-hero-btn,
+    .learn-hero .btn-primary {
+        margin-bottom: 24px;
+    }
+}
+
+/* TABLET LEARN PAGE ADJUSTMENTS */
+@media screen and (min-width: 768px) and (max-width: 1100px) {
+
+    /* HERO HEADING ALIGNMENT */
+    .learn-hero-content {
+        width: 100%;
+        max-width: 800px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .learn-hero-content h1 {
+        max-width: 850px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+    }
+
+    .learn-hero-content > p {
+        text-align: center;
+    }
+
+    /* SPACE BELOW START LEARNING BUTTON */
+    .learn-hero-content .btn {
+        display: inline-block;
+        margin-bottom: 32px !important;
+    }
+
+    /* CONTENTS PANEL AND TOPICS */
+    .learning-layout {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 20px !important;
+        width: 100%;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    /* PANEL: NORMAL FLOW UNTIL IT REACHES THE TOP */
+    .learning-sidebar {
+        position: sticky !important;
+        top: 12px !important;
+        left: auto !important;
+        transform: none !important;
+
+        order: 0;
+        align-self: stretch;
+        width: 100% !important;
+        max-height: none !important;
+        overflow: visible !important;
+
+        margin: 0 !important;
+        box-sizing: border-box;
+        z-index: 10;
+    }
+
+    .learning-sidebar h3 {
+        font-size: 17px;
+        margin-bottom: 5px;
+    }
+
+    .learning-sidebar p {
+        font-size: 12px;
+        margin-bottom: 12px;
+    }
+
+    .topic-menu {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    /* TOPIC CONTENT STARTS BELOW THE PANEL */
+    .learning-content {
+        order: 1;
+        position: relative;
+        width: 100% !important;
+        min-width: 0;
+        margin: 0 !important;
+        padding: 0;
+    }
+
+    .topic-detail {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .topic-detail-content {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .topic-illustration img {
+        max-width: 100%;
+        height: auto;
     }
 }
